@@ -18,7 +18,7 @@ TARGET_NAMES = {"炎の精霊", "水の精霊", "風の精霊", "大地の精霊
 
 
 def fetch_page(url):
-    req = Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    req = Request(url, headers={"User-Agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36"})
     with urlopen(req) as res:
         return res.read().decode("utf-8")
 
